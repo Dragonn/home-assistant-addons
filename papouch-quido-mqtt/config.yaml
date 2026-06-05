@@ -1,0 +1,42 @@
+name: "Papouch Quido MQTT Bridge"
+version: "1.0.0"
+slug: "papouch_quido_mqtt"
+description: "Bridges Papouch Quido ETH I/O modules to MQTT with Home Assistant discovery"
+url: "https://github.com/dragonn/home-assistant-addons"
+arch:
+  - aarch64
+  - amd64
+  - armhf
+  - armv7
+  - i386
+
+ports:
+  5000/tcp: 5000
+ports_description:
+  5000/tcp: "HTTP endpoint for Quido device push notifications"
+
+options:
+  mqtt_broker: "core-mosquitto"
+  mqtt_port: 1883
+  mqtt_user: ""
+  mqtt_password: ""
+  mqtt_discovery: true
+  snmp_write_community: "private"
+  snmp_oid_base: "1.3.6.1.4.1.18248.16.3.1.1.1"
+  devices: []
+
+schema:
+  mqtt_broker: str
+  mqtt_port: int
+  mqtt_user: str
+  mqtt_password: str
+  mqtt_discovery: bool
+  snmp_write_community: str
+  snmp_oid_base: str
+  devices:
+    - name: str
+      url: str
+      snmp_community: str?
+      snmp_oid_base: str?
+      user: str?
+      password: str?

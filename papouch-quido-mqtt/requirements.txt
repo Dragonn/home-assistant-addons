@@ -1,0 +1,5 @@
+Flask>=3.0
+Werkzeug>=2.3.7
+flask-mqtt>=1.0.5
+requests>=2.25
+gunicorn>=23.0.0
