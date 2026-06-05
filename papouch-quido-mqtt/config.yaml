@@ -1,5 +1,5 @@
 name: "Papouch Quido MQTT Bridge"
-version: "1.0.0"
+version: "0.1.0"
 slug: "papouch_quido_mqtt"
 description: "Bridges Papouch Quido ETH I/O modules to MQTT with Home Assistant discovery"
 url: "https://github.com/dragonn/home-assistant-addons"
