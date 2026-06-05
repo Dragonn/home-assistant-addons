@@ -1,5 +1,4 @@
-ARG BUILD_FROM
-FROM $BUILD_FROM
+FROM ghcr.io/home-assistant/base-python:3.12-alpine3.23
 
 RUN apk add --no-cache net-snmp-tools
 
